@@ -1,7 +1,7 @@
 // ---------------------------------------------------------------
 // Configuração do Firebase
-// Substitua os valores abaixo pelos do SEU projeto:
-// Console Firebase > Configurações do projeto > Seus apps > App da Web > Configuração do SDK
+// O projeto já vem configurado e pronto para uso.
+// Para usar outro projeto, substitua os valors abaixo pelos do seu.
 // ---------------------------------------------------------------
 import { initializeApp, getApps, getApp } from 'firebase/app';
 import {
