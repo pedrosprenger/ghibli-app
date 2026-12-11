@@ -5,7 +5,7 @@ O usuário cria uma conta, vê a lista de filmes, favorita, dá nota, marca os q
 
 **Aluno:** Pedro Henrique Sprenger do Nascimento
 
-**Link do repositório:** _coloque o link do GitHub aqui_
+**Link do repositório:** https://github.com/pedrosprenger/ghibli-app
 
 ## Tecnologias
 
