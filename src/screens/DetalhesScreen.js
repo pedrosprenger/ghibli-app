@@ -5,6 +5,7 @@ import Estrelas from '../components/Estrelas';
 import { useFavoritos } from '../hooks/useFavoritos';
 import { useAssistidos } from '../hooks/useAssistidos';
 import { useTema } from '../hooks/useTema';
+import { sinopsePt } from '../data/sinopses';
 
 // Tela de detalhes de um filme (recebe o filme pelos parâmetros da navegação).
 export default function DetalhesScreen({ route }) {
@@ -17,6 +18,7 @@ export default function DetalhesScreen({ route }) {
 
   const favorito = ehFavorito(filme.id);
   const assistido = ehAssistido(filme.id);
+  const sinopse = sinopsePt(filme);
 
   return (
     <ScrollView style={styles.container} contentContainerStyle={{ paddingBottom: 30 }}>
@@ -77,7 +79,7 @@ export default function DetalhesScreen({ route }) {
           <Text style={styles.info}>Nota (Rotten Tomatoes): {filme.rt_score}/100</Text>
         </View>
 
-        {!!filme.description && (
+        {!!sinopse && (
           <>
             <Text style={styles.secao}>Sinopse</Text>
             <Text style={styles.descricao}>{filme.description}</Text>
