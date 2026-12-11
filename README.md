@@ -73,22 +73,48 @@ Precisa ter o [Node.js](https://nodejs.org) instalado e o app **Expo Go** no cel
 1. Baixe o projeto e abra a pasta no terminal.
 2. Instale as dependências:
 
-```bash
+```
 npm install
 ```
 
-3. Configure o Firebase (veja a seção abaixo).
-4. Rode o projeto:
+3. Rode o projeto:
 
-```bash
+```
 npx expo start
 ```
 
-5. Escaneie o QR Code com o Expo Go (celular e computador na mesma rede Wi-Fi).
+4. Escaneie o QR Code com o Expo Go (celular e computador na mesma rede Wi-Fi).
 
-## Configurando o Firebase
 
-1. Crie um projeto em https://console.firebase.google.com
+## Como rodar o projeto
+
+Precisa ter o [Node.js](https://nodejs.org) instalado e o app **Expo Go** no celular.
+
+1. Baixe o projeto e abra a pasta no terminal.
+2. Instale as dependências:
+
+```
+npm install
+```
+
+3. Rode o projeto:
+
+```
+npx expo start
+```
+
+4. Escaneie o QR Code com o Expo Go (celular e computador na mesma rede Wi-Fi).
+
+
+
+
+## Firebase
+
+O Firebase já está configurado no arquivo `firebaseConfig.js`, então **não é necessário criar nenhum projeto** para testar o app. Basta seguir os passos de "Como rodar o projeto".
+
+Caso queira usar um projeto Firebase próprio:
+
+1. Crie um projeto em [https://console.firebase.google.com](https://console.firebase.google.com)
 2. Em **Authentication**, ative o método **E-mail/senha**.
 3. Em **Firestore Database**, crie o banco e, na aba **Regras**, cole:
 
@@ -105,11 +131,3 @@ service cloud.firestore {
 
 4. Adicione um app **Web** no projeto e copie as chaves (`firebaseConfig`).
 5. Cole as chaves no arquivo `firebaseConfig.js`.
-
-## Como os dados ficam no Firestore
-
-```
-users/{uid}                      -> nome, email, bio
-users/{uid}/favoritos/{filmeId}  -> dados do filme e nota (0 a 5)
-users/{uid}/assistidos/{filmeId} -> dados do filme e duração
-```
