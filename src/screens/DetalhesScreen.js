@@ -82,7 +82,7 @@ export default function DetalhesScreen({ route }) {
         {!!sinopse && (
           <>
             <Text style={styles.secao}>Sinopse</Text>
-            <Text style={styles.descricao}>{filme.description}</Text>
+            <Text style={styles.descricao}>{sinopse}</Text>
           </>
         )}
       </View>
